@@ -307,7 +307,7 @@ void BodyThrust::computeForce(float dt, bool throttling)
 	body->accumulateForce(worldForce, worldPos);
 }
 
-// STUB: WEBSERVICE 0x100ebb10
+// FUNCTION: WEBSERVICE 0x100ebb10
 // STUB: ROBLOX 0x0062abc0
 void Rocket::computeForce(float dt, bool throttling)
 {
@@ -320,7 +320,8 @@ void Rocket::computeForce(float dt, bool throttling)
 		Body* root = body->getRoot();
 
 		Vector3 targetDir = targetPos.direction();
-		Vector3 pAccel = targetPos * kThrustP;
+		Vector3 pAccel;
+		pAccel = targetPos * kThrustP;
 
 		Vector3 force = pAccel * root->getBranchMass();
 
